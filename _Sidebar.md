@@ -28,6 +28,6 @@
 * Rebuild our homeland
 
 # Be a X-Citizen
-## X-Citizen Consciousness
-## X-Citizen Knowledge
-## X-Citizen Technology
+## [X-Citizen Consciousness](https://github.com/x-citizen-foundation/x-citizen/wiki)
+## [X-Citizen Knowledge](https://github.com/x-citizen-foundation/x-citizen/wiki)
+## [X-Citizen TechnologyIndigo Children](https://github.com/x-citizen-foundation/x-citizen/wiki)
