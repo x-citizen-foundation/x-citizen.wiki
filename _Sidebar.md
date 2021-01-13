@@ -4,7 +4,7 @@
 # [Our spirit](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Spirit)
 # Hero we respect
 ## [Michael Jackson](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Heal-the-World)
-## Linus Torvalds
+## [Linus Torvalds](https://github.com/x-citizen-foundation/x-citizen/wiki)
 # Join us to
 * Save ourselves
 * Help each other
