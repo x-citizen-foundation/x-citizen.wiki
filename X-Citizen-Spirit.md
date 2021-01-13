@@ -1,4 +1,4 @@
-# Our Spirit
+# X-Citizen Spirit
 
 ## Internet Spirit
 1. Free
