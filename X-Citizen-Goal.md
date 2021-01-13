@@ -14,6 +14,6 @@ How to help each other?
 
 ## Rebuild our homeland
 ### Why
-### Why should we rebuild our homeland?
+Why should we rebuild our homeland?
 ### How
-### How to rebuild our homeland？
+How to rebuild our homeland？
