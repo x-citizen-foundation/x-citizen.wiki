@@ -1,5 +1,7 @@
-Welcome to the x-citizen wiki!
 # X-Citizen Wiki
+
+Welcome to the x-citizen wiki!
+**We aim to**
 ## Save ourselves
 
 ## Help each other
