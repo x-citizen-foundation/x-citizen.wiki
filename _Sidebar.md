@@ -1,9 +1,9 @@
 # X-Citizen
 # [Who we are](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Wiki)
 # [Our goal](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal)
-## [Save ourselves](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#save-ourselves)
-## [Help each other](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#help-each-other)
-## [Rebuild our homeland](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#rebuild-our-homeland)
+1. [Save ourselves](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#save-ourselves)
+1. [Help each other](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#help-each-other)
+1. [Rebuild our homeland](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#rebuild-our-homeland)
 # [Our spirit](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Spirit)
 # Hero we respect
 ## [Michael Jackson](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Heal-the-World)
