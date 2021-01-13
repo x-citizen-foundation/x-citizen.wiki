@@ -13,9 +13,10 @@ How to save ourselves?
 ## Help each other
 ### Why
 * Why should we help each other?
+
 Because the situation we face is not something we can solve on our own.  
 To get help from others, we should help others first.  
-A good community environment can make our life easier， 
+A good community environment can make our life easier，  
 However，community spirit is the cornerstone of maintaining our community order.
 ### How
 How to help each other?
