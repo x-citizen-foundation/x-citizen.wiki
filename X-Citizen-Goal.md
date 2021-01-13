@@ -27,7 +27,7 @@ How to help each other?
 
 Although we have a certain ability to explore the universe, so far the earth is still our only homeland.  
 We are now in an era that is close to the Doomsday.  
-Although we don't know what disaster we will suffer at the Doomsday， 
+Although we don't know what disaster we will suffer at the Doomsday，  
 The COVID-19 in the global pandemic has already given us a wake-up call.  
 **Fortunately, we still have time to do something.**
 ### How
