@@ -12,13 +12,10 @@ All of these, I still have unfinished things in my this life.
 
 Learn a lot about the essence of human knowledge.
 Including but not limited to the followings:
-* Consciousness
-*     《Bible》
-* Knowledge
-*     Astrology
-*     《Les Propheties》
-* Technology
-*     Survival skills
+* 《Bible》
+* Astrology
+* 《Les Propheties》
+* Survival skills
 
 ## Help each other
 ### Why
@@ -30,6 +27,9 @@ A good community environment can make our life easier，
 However，community spirit is the cornerstone of maintaining our community order.
 ### How
 How to help each other?
+* Do your best to support our family
+* Within the scope of ability, try to help the people who are in trouble
+* Support the construction of our living community
 
 ## Rebuild our homeland
 ### Why
@@ -42,3 +42,4 @@ The COVID-19 in the global pandemic has already given us a wake-up call.
 **Fortunately, we still have time to do something.**
 ### How
 How to rebuild our homeland？
+* Effective response to COVID-19
