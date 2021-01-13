@@ -13,12 +13,12 @@ All of these, I still have unfinished things in my this life.
 Learn a lot about the essence of human knowledge.
 Including but not limited to the followings:
 * Consciousness
-    《Bible》
+*     《Bible》
 * Knowledge
-    Astrology
-    《Les Propheties》
+*     Astrology
+*     《Les Propheties》
 * Technology
-    Survival skills
+*     Survival skills
 
 ## Help each other
 ### Why
