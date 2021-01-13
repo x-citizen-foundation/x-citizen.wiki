@@ -1,7 +1,9 @@
-# Philosophy
+# Spirit
 ## Internet Spirit
-* Free
-* Open
-* Share
+
+1. Open
+1. Share
+1. Free
+## Hacker Spirit
 
 * Cooperate
