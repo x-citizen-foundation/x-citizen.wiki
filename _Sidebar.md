@@ -5,6 +5,6 @@
 # Hero we respect
 ## [Michael Jackson](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Heal-the-World)
 # Join us to
-Save ourselves
-Help each other
-Rebuild our homeland
+* Save ourselves
+* Help each other
+* Rebuild our homeland
