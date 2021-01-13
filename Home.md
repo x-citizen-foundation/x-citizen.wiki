@@ -1,6 +1,6 @@
 # X-Citizen Wiki
 
 We aim to
-* Save ourselves
-* Help each other
-* Rebuild our homeland
+1. Save ourselves
+1. Help each other
+1. Rebuild our homeland
