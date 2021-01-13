@@ -5,6 +5,10 @@
 1. [Help each other](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#help-each-other)
 1. [Rebuild our homeland](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#rebuild-our-homeland)
 # [Our spirit](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Spirit)
+# Be a X-Citizen
+## X-Citizen Consciousness
+## X-Citizen Knowledge
+## X-Citizen Technology
 # Hero we respect
 ## [Michael Jackson](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Heal-the-World)
 ## [Linus Torvalds](https://github.com/x-citizen-foundation/x-citizen/wiki)
