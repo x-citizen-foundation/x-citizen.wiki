@@ -30,4 +30,4 @@
 # Be a X-Citizen
 ## [X-Citizen Consciousness](https://github.com/x-citizen-foundation/x-citizen/wiki)
 ## [X-Citizen Knowledge](https://github.com/x-citizen-foundation/x-citizen/wiki)
-## [X-Citizen TechnologyIndigo Children](https://github.com/x-citizen-foundation/x-citizen/wiki)
+## [X-Citizen Technology](https://github.com/x-citizen-foundation/x-citizen/wiki)
