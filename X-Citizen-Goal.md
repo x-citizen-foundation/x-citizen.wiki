@@ -28,7 +28,7 @@ A good community environment can make our life easier，
 However，community spirit is the cornerstone of maintaining our community order.
 
 ### How
-How to help each other?
+* How to help each other?
 * Do your best to support our family
 * Within the scope of ability, try to help the people who are in trouble
 * Support the construction of our living community
@@ -44,5 +44,5 @@ The COVID-19 in the global pandemic has already given us a wake-up call.
 **Fortunately, we still have time to do something.**
 
 ### How
-How to rebuild our homeland？
+* How to rebuild our homeland？
 * Effective response to COVID-19
