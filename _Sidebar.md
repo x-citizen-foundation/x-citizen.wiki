@@ -1,5 +1,5 @@
 # X-Citizen
-# [Who we are](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Wiki)
+# [Who we are](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Who-we-are)
 # [Our goal](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal)
 1. [Save ourselves](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#save-ourselves)
 1. [Help each other](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#help-each-other)
