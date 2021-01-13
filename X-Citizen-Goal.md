@@ -8,7 +8,17 @@ Because we have love in our hearts and we love our family deeply.
 Our family members are at risk and we need to do something for them.  
 All of these, I still have unfinished things in my this life.
 ### How
-How to save ourselves?
+* How to save ourselves?
+
+Learn a lot about the essence of human knowledge.
+Including but not limited to the followings:
+* Consciousness
+    《Bible》
+* Knowledge
+    Astrology
+    《Les Propheties》
+* Technology
+    Survival skills
 
 ## Help each other
 ### Why
