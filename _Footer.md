@@ -1,1 +1,1 @@
-Copyright (c) 2021 X-Citizen foundation. All rights reserved.
+Copyright © 2021 X-Citizen foundation. All rights reserved.
