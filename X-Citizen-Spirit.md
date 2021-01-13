@@ -22,4 +22,4 @@
 1. Cooperate
 1. Self drive
 1. **Share**
-1. *make a better place for you and for me*
+1. *Make a better place for you and for me*
