@@ -12,3 +12,5 @@
 * Save ourselves
 * Help each other
 * Rebuild our homeland
+# Our founder
+## Charlie Watchman
