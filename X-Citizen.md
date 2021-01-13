@@ -1,8 +1,6 @@
 # X-Citizen Wiki
 
-Welcome to the x-citizen wiki!
-
-##We aim to
+## We aim to
 
 ## Save ourselves
 
