@@ -1,4 +1,3 @@
-X-Citizen
 # X-Citizen
 
 # [Who we are](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Who-we-are)
